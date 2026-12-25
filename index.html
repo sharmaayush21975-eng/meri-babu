@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maaf Karde Meri Babu ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#e11d48;--text:#3f2b31;--muted:#7c5c66}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,sans-serif;background:linear-gradient(135deg,#fff1f2,#ffe4e6 50%,#fdf2f8);color:var(--text);min-height:100vh;overflow-x:hidden;padding:40px 18px 80px}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.heart{position:absolute;bottom:-30px;color:#e11d4830;animation:float linear infinite}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.container{max-width:680px;margin:auto;position:relative;z-index:1}
+.card{background:#ffffffeb;backdrop-filter:blur(10px);border:1px solid #fda4af59;border-radius:28px;padding:40px 32px;margin-bottom:24px;text-align:center;box-shadow:0 20px 60px #e11d481a}
+.badge{display:inline-block;background:#ffe4e6;color:var(--accent);padding:6px 16px;border-radius:99px;font-size:.8rem;margin-bottom:18px}
+h1,h2,.question{font-family:'Playfair Display',serif;color:#881337}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.25;margin-bottom:12px}
+.subtitle{color:var(--muted);line-height:1.6;max-width:500px;margin:auto}
+.letter{text-align:left;line-height:1.85;font-size:.98rem}
+.letter h2{text-align:center;font-size:1.5rem;margin-bottom:16px}
+.letter p{margin-bottom:16px}
+.quote{background:#fff1f2;border-left:4px solid var(--accent);padding:14px 18px;border-radius:0 14px 14px 0;font-style:italic;color:#881337;margin:18px 0}
+.signature{font:italic 1.2rem 'Playfair Display',serif;color:var(--accent);text-align:right;margin-top:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:20px}
+.reason{background:#fff1f2;border:1px solid #fecdd3;border-radius:18px;padding:18px 14px}
+.reason span{font-size:1.5rem}.reason h3{font-size:.95rem;color:#881337;margin:8px 0 4px}.reason p{font-size:.82rem;color:var(--muted);line-height:1.45}
+.question{font-size:1.7rem;margin-bottom:10px}
+.buttons{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:24px;flex-wrap:wrap;min-height:60px}
+button{font:500 .98rem Poppins,sans-serif;padding:13px 28px;border:0;border-radius:99px;cursor:pointer;transition:.25s}
+.yes{background:linear-gradient(135deg,#e11d48,#be123c);color:white;box-shadow:0 8px 24px #e11d484d}
+.no{background:#f3e8eb;color:#7c5c66}
+#response{display:none;margin-top:22px;background:#fff1f2;border:1px solid #fecdd3;border-radius:18px;padding:20px;line-height:1.6}
+#response h3{font:600 1.4rem 'Playfair Display',serif;color:var(--accent);margin-bottom:8px}
+@media(max-width:500px){.card{padding:30px 20px}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<main class="container">
+<section class="card"><div class="badge">Sirf Meri Jaan Ke Liye ❤️</div><h1>Meri babu, maaf karde meri baaton aur meri harakato ke liye please meri jaan</h1><p class="subtitle">I know I messed up, and I hate that I hurt you. Dil se maafi maang raha hoon—isliye yeh chhota sa page sirf tumhare liye banaya hai.</p></section>
+<section class="card letter"><h2>Dil Se Ek Baat</h2><p>Meri jaan,</p><div class="quote">"Meri babu, maaf karde meri baaton aur meri harakato ke liye please meri jaan."</div><p>Jo bhi maine kaha ya kiya, uske liye mujhe sach mein bahut bura lag raha hai. Koi excuse nahi hai—galti meri hi thi aur tumhe hurt karne ka mera koi irada nahi tha.</p><p>Tum mere liye bahut zyada important ho. I promise main aage se apni baaton aur harkaton ka dhyan rakhunga aur tumhari feelings ko kabhi lightly nahi lunga.</p><p>Jab bhi tumhara mann kare baat karne ka, main yahin hoon. Take all the time you need, babu.</p><div class="signature">— Tumhara hi, Ayush</div></section>
+<section class="card"><h2 style="margin-bottom:6px">Mera Promise</h2><p class="subtitle" style="font-size:.9rem">Chhoti cheezein jo main kabhi nahi bhoolunga</p><div class="grid"><div class="reason"><span>🤍</span><h3>Pehle Sununga</h3><p>Defensive hone ki jagah, pehle tumhari baat aur feelings samjhunga.</p></div><div class="reason"><span>✨</span><h3>No Careless Words</h3><p>Aage se apni baaton aur harkaton se tumhe hurt nahi karunga.</p></div><div class="reason"><span>🌹</span><h3>Full Attention</h3><p>Tumhara favourite food, ek lambi baat, aur sirf tumhara saath.</p></div></div></section>
+<section class="card"><div class="question">Maaf kar dogi na, babu?</div><p class="subtitle" style="font-size:.92rem">Koi jaldi nahi hai—bas tumhari smile wapas dekhna chahta hoon.</p><div class="buttons"><button class="yes" onclick="forgiveMe()">Theek hai, maaf kiya ❤️</button><button class="no" id="noBtn" onmouseover="moveButton()" onclick="moveButton()">Abhi thodi gussa hoon</button></div><div id="response"><h3>Thank you meri jaan 💕</h3><p>Jab mann kare call ya message kar dena. Tumhara favourite snack lekar aaunga aur sab kuch pyaar se sununga. I love you, babu!</p></div></section>
+</main>
+<script>
+const hearts=document.getElementById('hearts');
+function addHeart(symbol='❤'){const h=document.createElement('div');h.className='heart';h.textContent=symbol;h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*18)+'px';h.style.animationDuration=(8+Math.random()*10)+'s';h.style.animationDelay=Math.random()*5+'s';hearts.appendChild(h)}
+for(let i=0;i<18;i++)addHeart(['❤','♡','💕'][Math.floor(Math.random()*3)]);
+let dodges=0;const phrases=['Abhi thodi gussa hoon','Pakka maaf nahi karogi? 🥺','Tumhara favourite food dilaunga!','Please meri babu?','Sach mein bahut sorry hoon!'];
+function moveButton(){const b=document.getElementById('noBtn');b.textContent=phrases[++dodges%phrases.length];b.style.transform='translate('+(Math.random()-.5)*140+'px,'+(Math.random()-.5)*60+'px)'}
+function forgiveMe(){document.getElementById('response').style.display='block';document.getElementById('noBtn').style.display='none';for(let i=0;i<20;i++)addHeart('❤️')}
+</script>
+</body></html>
